@@ -3,29 +3,102 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="stylesheet" href="/style.css" />
-        <title>Jonjon's page</title>
+        <link rel="stylesheet" href="style.css" />
+
+        <title>DOWNSTACK | Sending lines</title>
     </head>
     <body>
         <header>
             <div class="header-content">
                 <a class="logo" href="index.html">DOWNSTACK</a>
                 <nav>
-                    <ul>
-                        <li>
-                            <a href="index.html" aria-current="page">Home</a>
-                        </li>
+                    <ul class="horizontal-nav">
+                        <li><a href="index.html">Home</a></li>
                         <li><a href="basics.html">Arstan</a></li>
                         <li><a href="chris.html">Chris</a></li>
                         <li><a href="openers.html">Leland</a></li>
-                        <li><a href="jonjon.html">JonJon</a></li>
+                        <li>
+                            <a href="jonjon.html" aria-current="page">JonJon</a>
+                        </li>
                     </ul>
                 </nav>
             </div>
         </header>
         <main>
-            <h1>Expert</h1>
-            <p>this is filler text for what an expert guide will be</p>
+            <section class="section-head">
+                <p><a href="index.html">Home</a> / <span>Sending lines</span></p>
+                <h1>Sending lines</h1>
+                <p>
+                    Intro paragraph: what sending lines means when you play
+                    against someone, and what this page covers.
+                </p>
+                <div class="level-wrapper">
+                    <div class="level-gauge">
+                        <div class="level level-one"></div>
+                        <div class="level level-two"></div>
+                        <div class="level level-three"></div>
+                        <div class="level level-four"></div>
+                    </div>
+                    <span>Level 4 of 4</span>
+                </div>
+            </section>
+            <section class="split">
+                <aside>
+                    <h3>On this page</h3>
+                    <nav>
+                        <ul class="vertical-nav">
+                            <li><a href="#t-spins">T-spins</a></li>
+                            <li><a href="#combos">Combos</a></li>
+                            <li>
+                                <a href="#back-to-back">Back-to-back</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </aside>
+                <article>
+                    <h2 id="t-spins">T-spins</h2>
+                    <p>Explain what a T-spin is and why it sends extra lines.</p>
+                    <figure>
+                        <img
+                            src="images/board-diagram.svg"
+                            alt="Describe the board shown in the diagram."
+                            width="288"
+                            height="400"
+                        />
+                        <figcaption>Fig. 1: caption for the diagram.</figcaption>
+                    </figure>
+                    <div class="tip">
+                        <h5>Try this</h5>
+                        <p>A short drill the reader can practise.</p>
+                    </div>
+                    <h2 id="combos">Combos</h2>
+                    <p>
+                        Explain combos: clearing lines with consecutive pieces.
+                    </p>
+                    <ul>
+                        <li>Point one</li>
+                        <li>Point two</li>
+                        <li>Point three</li>
+                    </ul>
+                    <h2 id="back-to-back">Back-to-back</h2>
+                    <p>
+                        Explain back-to-back bonuses for chaining quads and
+                        T-spins.
+                    </p>
+                </article>
+            </section>
+            <section class="page-navigation">
+                <a href="openers.html" class="page-navigation-button">
+                    <h5>&lt;- Previous guide</h5>
+                    <h3>Openers</h3>
+                    <p>03 · Advanced · by Leland</p>
+                </a>
+                <a href="index.html" class="page-navigation-button align-right">
+                    <h5>Back to -&gt;</h5>
+                    <h3>All guides</h3>
+                    <p>The home page</p>
+                </a>
+            </section>
         </main>
         <footer>
             <div class="footer-content">
