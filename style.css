@@ -572,6 +572,11 @@ aside {
     nav ul {
         gap: var(--space-4);
     }
+
+    th,
+    td {
+        padding: var(--space-2);
+    }
     aside {
         max-width: 100%;
         position: relative;
