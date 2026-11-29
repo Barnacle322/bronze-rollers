@@ -3,29 +3,279 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="stylesheet" href="/style.css" />
-        <title>Jonjon's page</title>
+        <link rel="stylesheet" href="style.css" />
+
+        <title>DOWNSTACK | Sending lines</title>
     </head>
     <body>
         <header>
             <div class="header-content">
                 <a class="logo" href="index.html">DOWNSTACK</a>
                 <nav>
-                    <ul>
-                        <li>
-                            <a href="index.html" aria-current="page">Home</a>
-                        </li>
+                    <ul class="horizontal-nav">
+                        <li><a href="index.html">Home</a></li>
                         <li><a href="basics.html">Arstan</a></li>
                         <li><a href="chris.html">Chris</a></li>
                         <li><a href="openers.html">Leland</a></li>
-                        <li><a href="jonjon.html">JonJon</a></li>
+                        <li>
+                            <a href="jonjon.html" aria-current="page">JonJon</a>
+                        </li>
                     </ul>
                 </nav>
             </div>
         </header>
         <main>
-            <h1>Expert</h1>
-            <p>this is filler text for what an expert guide will be</p>
+            <section class="section-head">
+                <p><a href="index.html">Home</a> / <span>Sending lines</span></p>
+                <h1>Sending lines</h1>
+                <p>
+                    Tetris can also be played in a competitive one-versus-one format, where your line clears will send garbage lines to your opponent. You can still play like you usually do, but in order to optimize your attacks, this guide will outline the ways you can.
+                </p>
+                <div class="level-wrapper">
+                    <div class="level-gauge">
+                        <div class="level level-one"></div>
+                        <div class="level level-two"></div>
+                        <div class="level level-three"></div>
+                        <div class="level level-four"></div>
+                    </div>
+                    <span>Level 4 of 4</span>
+                </div>
+            </section>
+            <section class="split">
+                <aside>
+                    <h3>On this page</h3>
+                    <nav>
+                        <ul class="vertical-nav">
+                            <li><a href="#t-spins">T-spins</a></li>
+                            <li><a href="#combos">Combos</a></li>
+                            <li>
+                                <a href="#back-to-back">Back-to-back</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </aside>
+                <article>
+                    <h2 id="t-spins">T-spins</h2>
+                    <p><b>T-spins</b>, or "spin moves" as they're officially called, are moves where you "kick" a T-piece into a space that can accommodate said piece. This is usually done with a setup, where you cover a T-shaped hole in your stack, then spin the T-piece into it.</p>
+                    <figure>
+                        <img
+                            src="images/board-diagram-tspin.svg"
+                            alt="A Tetris board with a purple T piece falling near the top. The grey stack below has a T-shaped gap in the fourth and fifth columns, and a faint outline shows the T landing in that gap."
+                            width="288"
+                            height="484"
+                        />
+                        <figcaption>
+                            Fig. 1: a stack with a T-shaped hole, with the T-piece lined up, ready to be dropped and spun in.
+                        </figcaption>
+                    </figure>
+                    <p>While criteria can differ between the various Tetris games, they generally follow this set of rules when considering if a move was a spin move or not:</p>
+                    <ul>
+                        <li>Last successful movement of the piece must be a rotation. Any rotation can work. For example, if you spin a piece clockwise, then counter-clockwise, ending up facing the same way it started, this can still trigger the spin bonus.</li>
+                        <li>3 of the 4 squares diagonally adjacent to the piece's center must be occupied.</li>
+                        <li>(Optional) If only 2 of the 4 squares are occupied, some games classify this as a "mini" and may award bonuses differently.</li>
+                    </ul>
+                    <p>Performing a successful T-spin doubles the number of lines sent:</p>
+                    <ul>
+                        <li><b>T-spin Single</b>: 1 line cleared -> 2 lines sent</li>
+                        <li><b>T-spin Double</b>: 2 lines cleared -> 4 lines sent</li>
+                        <li><b>T-spin Triple</b>: 3 lines cleared -> 6 lines sent</li>
+                    </ul>
+                    <h2 id="combos">Combos</h2>
+                    <p>
+                        <b>Combos</b> (also known as <b>REN</b> in Japanese games) are bonuses granted for chaining multiple line clears in a row. This can be done with a setup, as pictured in the diagram below, but can sometimes happen naturally as you downstack.
+                    </p>
+                    <figure>
+                        <img
+                            src="images/board-diagram-4wide.svg"
+                            alt="A Tetris board where the left three and right three columns are stacked to the top with grey blocks, leaving a four-wide empty well in the middle. A green S piece falls into the well, and a faint outline shows it landing at the bottom."
+                            width="288"
+                            height="568"
+                        />
+                        <figcaption>
+                            Fig. 2: a typical "4-wide" combo setup, with an S-piece ready to start the chain.
+                        </figcaption>
+                    </figure>
+                    <p>While you have a combo count going, the number of garbage lines you send to your opponent will be given a bonus. This bonus differs between Tetris games, which is what the table below outlines.</p>
+                    <table>
+                        <caption>
+                            Bonus garbage lines sent by combo count
+                        </caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Combo</th>
+                                <th scope="col">Tetris Friends</th>
+                                <th scope="col">Tetris 99</th>
+                                <th scope="col">Tetris Effect: Connected</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">1</th>
+                                <td>0</td>
+                                <td>1</td>
+                                <td>0</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">2</th>
+                                <td>1</td>
+                                <td>1</td>
+                                <td>1</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">3</th>
+                                <td>1</td>
+                                <td>2</td>
+                                <td>1</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">4</th>
+                                <td>1</td>
+                                <td>2</td>
+                                <td>2</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">5</th>
+                                <td>3</td>
+                                <td>3</td>
+                                <td>2</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">6</th>
+                                <td>3</td>
+                                <td>3</td>
+                                <td>2</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">7</th>
+                                <td>4</td>
+                                <td>4</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">8</th>
+                                <td>4</td>
+                                <td>4</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">9</th>
+                                <td>4</td>
+                                <td>4</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">10</th>
+                                <td>4</td>
+                                <td>5</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">11</th>
+                                <td>4</td>
+                                <td>5</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">12</th>
+                                <td>5</td>
+                                <td>5</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">13+</th>
+                                <td>5</td>
+                                <td>5</td>
+                                <td>4</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="tip warning">
+                        <h5>TETR.IO Specific</h5>
+                        <p>TETR.IO uses a combo "multiplier" system instead of an additive one. You can see more details on the <a href="https://tetris.wiki/TETR.IO#Combo_System:_%22Multiplier%22">tetris.wiki</a> page.</p>
+                    </div>
+                    <h2 id="back-to-back">Back-to-back</h2>
+                    <p>
+                        <b>Back-to-back (B2B)</b> line clears are a combination of two or more "difficult" line clears in a row. For example, a Quad into a Quad, or a T-spin Double into a Quad. While you have a B2B chain going, each difficult clear sends 1 extra line.
+                    </p>
+                    <table>
+                        <caption>
+                            Garbage lines sent in games that follow the Tetris Guideline
+                        </caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Clear</th>
+                                <th scope="col">Difficult?</th>
+                                <th scope="col">Lines sent</th>
+                                <th scope="col">With B2B</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Single</th>
+                                <td>No</td>
+                                <td>0</td>
+                                <td>-</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Double</th>
+                                <td>No</td>
+                                <td>1</td>
+                                <td>-</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Triple</th>
+                                <td>No</td>
+                                <td>2</td>
+                                <td>-</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Quad</th>
+                                <td>Yes</td>
+                                <td>4</td>
+                                <td>5</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">T-spin Single</th>
+                                <td>Yes</td>
+                                <td>2</td>
+                                <td>3</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">T-spin Double</th>
+                                <td>Yes</td>
+                                <td>4</td>
+                                <td>5</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">T-spin Triple</th>
+                                <td>Yes</td>
+                                <td>6</td>
+                                <td>7</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <div class="tip">
+                        <h5>Try this</h5>
+                        <p>Before you send that I-piece down your well, check to see if it's <i>actually</i> 4 high, so you don't break your back-to-back chain.</p>
+                    </div>
+                    <div class="tip warning">
+                        <h5>TETR.IO Specific</h5>
+                        <p>TETR.IO now uses a "Back-to-back Charging" system as of July 26th, 2024, which is unique to TETR.IO, and is the ruleset that's used in ranked play. Check the <a href="https://tetris.wiki/TETR.IO#Back-to-Back_Charging">tetris.wiki</a> page for more information.</p>
+                    </div>
+                </article>
+            </section>
+            <section class="page-navigation">
+                <a href="openers.html" class="page-navigation-button">
+                    <h5>&lt;- Previous guide</h5>
+                    <h3>Openers</h3>
+                    <p>03 · Advanced · by Leland</p>
+                </a>
+                <a href="index.html" class="page-navigation-button align-right">
+                    <h5>Back to -&gt;</h5>
+                    <h3>All guides</h3>
+                    <p>The home page</p>
+                </a>
+            </section>
         </main>
         <footer>
             <div class="footer-content">
