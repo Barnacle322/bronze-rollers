@@ -56,7 +56,7 @@
                 </aside>
                 <article>
                     <h2 id="t-spins">T-spins</h2>
-                    <p><b>T-Spins</b>, or "spin moves" as they're officially called, are moves where you "kick" a T-piece into a space that can accommodate said piece. This is usually done with a setup, where you would cover a T-shaped hole in your stack, where then you'll able able to perform a T-spin in the hole.</p>
+                    <p><b>T-spins</b>, or "spin moves" as they're officially called, are moves where you "kick" a T-piece into a space that can accommodate said piece. This is usually done with a setup, where you cover a T-shaped hole in your stack, then spin the T-piece into it.</p>
                     <figure>
                         <img
                             src="images/board-diagram-tspin.svg"
@@ -65,24 +65,24 @@
                             height="484"
                         />
                         <figcaption>
-                            Fig. 1: a stack with a T-shaped hole, with the T-piece lined up, ready to be dropped and spun in
+                            Fig. 1: a stack with a T-shaped hole, with the T-piece lined up, ready to be dropped and spun in.
                         </figcaption>
                     </figure>
-                    <p>While criteria can differ between the various Tetris games, they all follow these set of rules when considering if a move was a spin move or not:</p>
+                    <p>While criteria can differ between the various Tetris games, they generally follow this set of rules when considering if a move was a spin move or not:</p>
                     <ul>
-                        <li>Last successful movement of the piece must be a rotation. Any rotation can work, for example if you spin a piece clockwise, then counter-clockwise, resulting in a new rotation of zero, this can still trigger the spin bonus.</li>
+                        <li>Last successful movement of the piece must be a rotation. Any rotation can work. For example, if you spin a piece clockwise, then counter-clockwise, ending up facing the same way it started, this can still trigger the spin bonus.</li>
                         <li>3 of the 4 squares diagonally adjacent to the piece's center must be occupied.</li>
                         <li>(Optional) If only 2 of the 4 squares are occupied, some games classify this as a "mini" and may award bonuses differently.</li>
                     </ul>
-                    <p>Performing a successful T-Spin doubles the amount of lines sent:</p>
+                    <p>Performing a successful T-spin doubles the number of lines sent:</p>
                     <ul>
-                    	<li><b>T-Spin Single</b>: 1 Line Cleared -> 2 Lines Sent</li>
-                    	<li><b>T-Spin Double</b>: 2 Lines Cleared -> 4 Lines Sent</li>
-                    	<li><b>T-Spin Triple</b>: 3 Lines Cleared -> 6 Lines Sent</li>
+                        <li><b>T-spin Single</b>: 1 line cleared -> 2 lines sent</li>
+                        <li><b>T-spin Double</b>: 2 lines cleared -> 4 lines sent</li>
+                        <li><b>T-spin Triple</b>: 3 lines cleared -> 6 lines sent</li>
                     </ul>
                     <h2 id="combos">Combos</h2>
                     <p>
-                        <b>Combos</b> (also known as <b>REN</b> in Japanese games) are bonuses granted for chaining multiple line clears in a row. This can be done with a setup, as pictured in the diagram below, but sometimes can happen naturally as you downstack.
+                        <b>Combos</b> (also known as <b>REN</b> in Japanese games) are bonuses granted for chaining multiple line clears in a row. This can be done with a setup, as pictured in the diagram below, but can sometimes happen naturally as you downstack.
                     </p>
                     <figure>
                         <img
@@ -92,13 +92,13 @@
                             height="568"
                         />
                         <figcaption>
-                            Fig. 2: a typical "4-wide" combo setup, with an S-piece ready to start the chain
+                            Fig. 2: a typical "4-wide" combo setup, with an S-piece ready to start the chain.
                         </figcaption>
                     </figure>
-                    <p>While you have a combo count going, the amount of garbage lines you send to your opponent will be given a bonus. This bonus can differ between different Tetris games, which is what the table below outlines.</p>
+                    <p>While you have a combo count going, the number of garbage lines you send to your opponent will be given a bonus. This bonus differs between Tetris games, which is what the table below outlines.</p>
                     <table>
                         <caption>
-                            Bonus garbage lines sent by combo count (for the listed games)
+                            Bonus garbage lines sent by combo count
                         </caption>
                         <thead>
                             <tr>
@@ -191,11 +191,11 @@
                     </table>
                     <div class="tip warning">
                         <h5>TETR.IO Specific</h5>
-                        <p>TETR.IO uses a combo "multiplier" system instead of a additive one. You can see more details on the <a href="https://tetris.wiki/TETR.IO#Combo_System:_%22Multiplier%22">tetris.wiki</a> page.</p>
+                        <p>TETR.IO uses a combo "multiplier" system instead of an additive one. You can see more details on the <a href="https://tetris.wiki/TETR.IO#Combo_System:_%22Multiplier%22">tetris.wiki</a> page.</p>
                     </div>
                     <h2 id="back-to-back">Back-to-back</h2>
                     <p>
-                        <b>Back-to-back (B2B)</b> line clears are a combination of two or more "difficult" line clears in a row. For example, a Quad into a Quad, or a T-Spin Double into a Quad. While you have a B2B chain going, all of your garbage lines sent get +1 bonus line sent along with it.
+                        <b>Back-to-back (B2B)</b> line clears are a combination of two or more "difficult" line clears in a row. For example, a Quad into a Quad, or a T-spin Double into a Quad. While you have a B2B chain going, each difficult clear sends 1 extra line.
                     </p>
                     <table>
                         <caption>
@@ -235,19 +235,19 @@
                                 <td>5</td>
                             </tr>
                             <tr>
-                                <th scope="row">T-Spin Single</th>
+                                <th scope="row">T-spin Single</th>
                                 <td>Yes</td>
                                 <td>2</td>
                                 <td>3</td>
                             </tr>
                             <tr>
-                                <th scope="row">T-Spin Double</th>
+                                <th scope="row">T-spin Double</th>
                                 <td>Yes</td>
                                 <td>4</td>
                                 <td>5</td>
                             </tr>
                             <tr>
-                                <th scope="row">T-Spin Triple</th>
+                                <th scope="row">T-spin Triple</th>
                                 <td>Yes</td>
                                 <td>6</td>
                                 <td>7</td>
@@ -256,7 +256,7 @@
                     </table>
                     <div class="tip">
                         <h5>Try this</h5>
-                        <p>Before you send that I-piece down your well, check to see if it's <i>actually</i> 4 high, in order to not break your back-to-back chain.</p>
+                        <p>Before you send that I-piece down your well, check to see if it's <i>actually</i> 4 high, so you don't break your back-to-back chain.</p>
                     </div>
                     <div class="tip warning">
                         <h5>TETR.IO Specific</h5>
