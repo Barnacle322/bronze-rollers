@@ -464,6 +464,14 @@ aside {
     color: var(--text-muted);
 }
 
+.tip.warning {
+    border-color: #c9825a;
+}
+
+.tip.warning h5 {
+    color: #c9825a;
+}
+
 .align-right {
     text-align: end;
 }
