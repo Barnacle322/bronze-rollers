@@ -459,6 +459,23 @@ aside {
     height: min-content;
 }
 
+article h2 {
+    margin-top: var(--space-12);
+}
+
+article h2:first-child {
+    margin-top: 0;
+}
+
+article h3 {
+    font-size: 28px;
+    margin-top: var(--space-8);
+}
+
+article figure {
+    margin-bottom: var(--space-6);
+}
+
 .vertical-nav {
     flex-direction: column;
     gap: 4px;
@@ -557,6 +574,10 @@ p.label {
 
     h2 {
         font-size: 28px;
+    }
+
+    article h3 {
+        font-size: 22px;
     }
 
     nav ul {
